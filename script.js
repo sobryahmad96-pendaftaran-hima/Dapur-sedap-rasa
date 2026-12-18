@@ -45,7 +45,7 @@ function tampilkanNotifikasi(pesan, jenis) {
     .hide()
     .removeClass("sukses gagal")
     .addClass(jenis)
-    .text(pesan
+    .text(pesan)
     .fadeIn();
 }
 
@@ -53,8 +53,6 @@ function tampilkanNotifikasi(pesan, jenis) {
 function muatPaket() {
   $.ajax({
     url: "paket.json",
-    method: "GET",
-       url: "paket.json",
     method: "GET",
     dataType: "json"
   })
