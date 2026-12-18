@@ -54,7 +54,9 @@ function muatPaket() {
   $.ajax({
     url: "paket.json",
     method: "GET",
-    dataType: "paket.json"
+       url: "paket.json",
+    method: "GET",
+    dataType: "json"
   })
     .done(function (data) {
       daftarPaket = data;
