@@ -1,0 +1,119 @@
+[
+  {
+    "id": "hemat",
+    "kategori": "kotak",
+    "nama": "Nasi Kotak Hemat",
+    "harga": 20000,
+    "gambar": "img/nasi_kotak.jpg",
+    "menu": [
+      "Nasi putih",
+      "Ayam goreng",
+      "Tahu tempe",
+      "Sambal"
+    ]
+  },
+  {
+    "id": "komplit",
+    "kategori": "kotak",
+    "nama": "Nasi Kotak Komplit",
+    "harga": 28000,
+    "gambar": "img/nasi_kotak.jpg",
+    "menu": [
+      "Nasi putih",
+      "Ayam bakar",
+      "Mie goreng",
+      "Buah"
+    ]
+  },
+  {
+    "id": "premium",
+    "kategori": "kotak",
+    "nama": "Nasi Kotak Premium",
+    "harga": 35000,
+    "gambar": "img/nasi_kotak.jpg",
+    "menu": [
+      "Nasi uduk",
+      "Rendang daging",
+      "Telur balado",
+      "Puding"
+    ]
+  },
+  {
+    "id": "keluarga",
+    "kategori": "prasmanan",
+    "nama": "Prasmanan Keluarga",
+    "harga": 40000,
+    "gambar": "img/prasmanan.jpg",
+    "menu": [
+      "Nasi putih",
+      "Ayam kecap",
+      "Sayur sop",
+      "Kerupuk"
+    ]
+  },
+  {
+    "id": "kantor",
+    "kategori": "prasmanan",
+    "nama": "Prasmanan Kantor",
+    "harga": 45000,
+    "gambar": "img/prasmanan.jpg",
+    "menu": [
+      "Nasi putih",
+      "Rendang daging",
+      "Capcay",
+      "Es buah"
+    ]
+  },
+  {
+    "id": "pesta",
+    "kategori": "prasmanan",
+    "nama": "Prasmanan Pesta",
+    "harga": 60000,
+    "gambar": "img/prasmanan.jpg",
+    "menu": [
+      "Nasi goreng",
+      "Sate ayam",
+      "Ikan asam manis",
+      "Es campur"
+    ]
+  },
+  {
+    "id": "mini",
+    "kategori": "tumpeng",
+    "nama": "Tumpeng Mini",
+    "harga": 25000,
+    "gambar": "img/Tumpeng.jpg",
+    "menu": [
+      "Nasi kuning",
+      "Ayam goreng",
+      "Orek tempe",
+      "Urap"
+    ]
+  },
+  {
+    "id": "syukuran",
+    "kategori": "tumpeng",
+    "nama": "Tumpeng Syukuran",
+    "harga": 35000,
+    "gambar": "img/Tumpeng.jpg",
+    "menu": [
+      "Nasi kuning",
+      "Ayam ingkung",
+      "Perkedel",
+      "Urap"
+    ]
+  },
+  {
+    "id": "spesial",
+    "kategori": "tumpeng",
+    "nama": "Tumpeng Spesial",
+    "harga": 50000,
+    "gambar": "img/Tumpeng.jpg",
+    "menu": [
+      "Nasi kuning",
+      "Ayam bakar",
+      "Daging empal",
+      "Telur balado"
+    ]
+  }
+]

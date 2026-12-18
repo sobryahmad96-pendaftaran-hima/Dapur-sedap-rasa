@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dapur Sedap Rasa - Pemesanan Katering</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Selamat Datang di Dapur Sedap Rasa</h1>
+    <p>Temukan paket katering untuk acaramu dengan mudah.</p>
+    <button type="button" id="tombol-menu" class="tombol-menu" aria-label="Buka menu navigasi">☰ Menu</button>
+    <nav id="navigasi">
+      <a href="#kategori">Paket</a>
+      <a href="#pesan">Pesan</a>
+      <a href="#daftar">Daftar Pesanan</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="kategori" class="bagian">
+      <h2>Pilih Kategori Paket</h2>
+      <div class="kategori">
+        <button type="button" class="tombol-kategori biru aktif" data-kategori="kotak">Nasi Kotak</button>
+        <button type="button" class="tombol-kategori hijau" data-kategori="prasmanan">Prasmanan</button>
+        <button type="button" class="tombol-kategori oranye" data-kategori="tumpeng">Tumpeng</button>
+      </div>
+    </section>
+
+    <section id="paket" class="bagian muda">
+      <h2 id="judul-paket">Daftar Paket Nasi Kotak</h2>
+      <p id="status-ajax" class="status" role="status">Memuat daftar paket...</p>
+      <div class="filter">
+        <label for="cari">Cari menu</label>
+        <input type="text" id="cari" placeholder="Contoh: ayam">
+      </div>
+      <!-- Kartu paket diisi oleh AJAX dari data/paket.json -->
+      <div id="daftar-paket" class="grid"></div>
+    </section>
+
+    <section id="pesan" class="bagian">
+      <h2>Formulir Pemesanan</h2>
+      <p>Kolom bertanda <span class="wajib">*</span> wajib diisi.</p>
+      <div id="notifikasi" class="notifikasi" role="alert"></div>
+
+      <form id="form-pesan" novalidate>
+        <label for="nama">Nama lengkap <span class="wajib">*</span></label>
+        <input type="text" id="nama">
+        <small class="error" id="error-nama"></small>
+
+        <label for="email">Email <span class="wajib">*</span></label>
+        <input type="email" id="email" placeholder="nama@email.com">
+        <small class="error" id="error-email"></small>
+
+        <label for="telepon">Nomor telepon <span class="wajib">*</span></label>
+        <input type="tel" id="telepon" placeholder="081234567890">
+        <small class="error" id="error-telepon"></small>
+
+        <label for="pilihan-paket">Paket <span class="wajib">*</span></label>
+        <select id="pilihan-paket">
+          <option value="">-- Pilih paket --</option>
+        </select>
+        <small class="error" id="error-pilihan-paket"></small>
+
+        <label for="jumlah">Jumlah porsi (minimal 5) <span class="wajib">*</span></label>
+        <input type="number" id="jumlah" min="5" step="1">
+        <small class="error" id="error-jumlah"></small>
+
+        <label for="tanggal">Tanggal acara <span class="wajib">*</span></label>
+        <input type="date" id="tanggal">
+        <small class="error" id="error-tanggal"></small>
+
+        <label for="alamat">Alamat pengiriman <span class="wajib">*</span></label>
+        <textarea id="alamat" rows="3"></textarea>
+        <small class="error" id="error-alamat"></small>
+
+        <label for="catatan">Catatan tambahan</label>
+        <textarea id="catatan" rows="2" maxlength="150"></textarea>
+        <small><span id="hitung-catatan">0</span>/150 karakter</small>
+
+        <p class="total">Perkiraan total: <strong id="total">Rp0</strong></p>
+        <button type="submit" class="tombol">Kirim Pesanan</button>
+      </form>
+    </section>
+
+    <section id="daftar" class="bagian">
+      <h2>Daftar Pesanan</h2>
+      <p id="ringkasan"></p>
+      <p id="kosong">Belum ada pesanan.</p>
+      <div class="bungkus-tabel">
+        <table id="tabel-pesanan">
+          <thead>
+            <tr>
+              <th>Nama</th><th>Kontak</th><th>Paket</th><th>Porsi</th>
+              <th>Tanggal</th><th>Alamat dan catatan</th><th>Total</th><th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="isi-tabel"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bagian">
+      <h2>Cara Memesan</h2>
+      <button type="button" id="tombol-info" class="tombol">Tampilkan / Sembunyikan</button>
+      <article id="info-pesan">
+        <ol>
+          <li>Pilih paket yang sesuai dengan acara.</li>
+          <li>Isi formulir dengan data yang benar.</li>
+          <li>Periksa pesanan pada daftar pesanan.</li>
+        </ol>
+        <p>Ini adalah simulasi untuk tugas kuliah, tidak ada transaksi sungguhan.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <h2>Kontak</h2>
+    <p>Serang, Banten · info@example.com · 08xx-xxxx-xxxx</p>
+    <p>&copy; 2026 Dapur Sedap Rasa. Proyek UAS Pemrograman Web 1.</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
