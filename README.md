@@ -1,4 +1,4 @@
-# Dapur Sedap Rasa - Website Pemesanan Katering
+# PROJEK UAS - Dapur Sedap Rasa
 
 Proyek UAS Pemrograman Web 1, Sistem Informasi, Universitas Pamulang Kampus Serang.
 
