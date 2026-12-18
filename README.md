@@ -43,10 +43,10 @@ HTML, CSS, JavaScript, jQuery 3.7.1 (CDN), dan AJAX.
 File `index.html` jangan dibuka dengan klik ganda, karena browser akan memblokir pengambilan data JSON. Koneksi internet diperlukan untuk memuat jQuery.
 
 ## Website Online
-[isi tautan GitHub Pages]
+(https://youtu.be/Dro1aCmZwBI)
 
 ## Screenshot
-[tambahkan screenshot: beranda, paket, formulir, daftar pesanan, tampilan HP]
+[alt text](<Screenshot 2026-12-18 215339.png>) ![alt text](<Screenshot 2026-12-18 215406.png>) ![alt text](<Screenshot 2026-12-16 092346.png>) ![alt text](<Screenshot 2026-12-18 201351.png>) ![alt text](<Screenshot 2026-12-18 215247.png>) ![alt text](<Screenshot 2026-12-18 215324.png>)
 
 ## Video Tutorial
-[isi tautan video]
+[https://youtu.be/Dro1aCmZwBI)
