@@ -52,7 +52,7 @@ function tampilkanNotifikasi(pesan, jenis) {
 // ===== 3. AJAX: mengambil data JSON tanpa memuat ulang halaman =====
 function muatPaket() {
   $.ajax({
-    url: "data/paket.json",
+    url: "paket.json",
     method: "GET",
     dataType: "json"
   })
