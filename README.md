@@ -43,10 +43,15 @@ HTML, CSS, JavaScript, jQuery 3.7.1 (CDN), dan AJAX.
 File `index.html` jangan dibuka dengan klik ganda, karena browser akan memblokir pengambilan data JSON. Koneksi internet diperlukan untuk memuat jQuery.
 
 ## Website Online
-(https://youtu.be/Dro1aCmZwBI)
+[Buka Website](https://sobryahmad96-pendaftaran-hima.github.io/Dapur-sedap-rasa/)
 
 ## Screenshot
-[alt text](<Screenshot 2026-12-18 215339.png>) ![alt text](<Screenshot 2026-12-18 215406.png>) ![alt text](<Screenshot 2026-12-16 092346.png>) ![alt text](<Screenshot 2026-12-18 201351.png>) ![alt text](<Screenshot 2026-12-18 215247.png>) ![alt text](<Screenshot 2026-12-18 215324.png>)
+## Screenshot
+![Beranda](<Screenshot 2026-12-18 215339.png>)
+![Paket](<Screenshot 2026-12-18 215406.png>)
+![Formulir](<Screenshot 2026-12-16 092346.png>)
+![Daftar Pesanan](<Screenshot 2026-12-18 201351.png>)
+![Tampilan HP](<Screenshot 2026-12-18 215247.png>)
 
 ## Video Tutorial
-[https://youtu.be/Dro1aCmZwBI)
+[Tonton Video Tutorial](https://youtu.be/Dro1aCmZwBI)
